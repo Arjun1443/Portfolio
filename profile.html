@@ -770,7 +770,28 @@ h2 {
     opacity: 1 !important;
     transform: translateY(0) scale(1) !important;
 }
-    </style>
+    
+/* Refined project cards and clear source/demo actions */
+.projects-section{max-width:1100px;padding:42px 34px}
+.projects-section>h2{text-align:center;margin-bottom:10px}
+.projects-intro{max-width:760px;margin:0 auto 28px;text-align:center;color:#31566a;line-height:1.6}
+.projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.project-card{max-width:none;min-width:0;width:auto;display:flex;flex-direction:column;padding:24px;background:#fff;border:1px solid #d8edf0;border-radius:16px;box-shadow:0 5px 18px rgba(0,70,95,.09);color:#17394b}
+.project-card h3{color:#087e91;font-size:1.15rem;line-height:1.35;margin:8px 0 12px}
+.project-card p{color:#36586a;font-size:.96rem;line-height:1.6;margin:0 0 22px;flex:1}
+.project-card-top{display:flex;justify-content:space-between;align-items:center}
+.project-kicker{font-size:.7rem;letter-spacing:1.5px;font-weight:800;color:#168b87}
+.project-number{font-size:.8rem;font-weight:800;color:#8aa8b1}
+.project-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.project-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 15px;border-radius:22px;text-decoration:none;font-size:.88rem;font-weight:700;transition:transform .2s,box-shadow .2s;min-width:105px}
+.project-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px #00334e22}
+.github-btn{background:#102b43;color:#fff}
+.demo-btn{background:linear-gradient(90deg,#43e97b,#38f9d7);color:#00334e}
+.demo-btn.unavailable{background:#edf2f4;color:#72848b;border:1px solid #d8e1e4;cursor:not-allowed}
+@media(max-width:900px){.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.projects-section{padding:28px 14px}.projects-grid{grid-template-columns:1fr}.project-card{padding:21px}.project-actions{gap:8px}}
+
+</style>
 </head>
 <body>
     <header>
@@ -878,220 +899,40 @@ h2 {
         </section>
 
         <section class="projects-section" id="projects">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-                
-                 <div class="project-card">
-                    <h3>Google ADK + Gemini + MCP Integration</h3>
-                    <p>
-                       Developed a complete workflow demonstrating how to build, run, and manage LLM-powered agents using Google ADK, Gemini models, retry-safe API calls, and MCP Tool integrations.
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
+<h2>Featured Projects</h2>
+<p class="projects-intro">Selected AI, machine-learning, GenAI and full-stack projects. Each card links directly to its source repository; live demos are provided where publicly available.</p>
+<div class="projects-grid"><article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">01</span></div><h3>Agentic RAG Research Assistant</h3><p>PDF research workflow with page-aware chunking, hybrid BM25 + vector retrieval, reciprocal-rank fusion, provenance and corrective retrieval. Stack: Python, FAISS, Groq, FastAPI.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Agentic-RAG-Research-Assistant" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">02</span></div><h3>Sentinel — AI Security Assistant</h3><p>Security review workflow for commit-aware findings, revision comparison, OSV vulnerability checks and Markdown/SARIF reporting.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Sentinel" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">03</span></div><h3>Supply Chain Multi-Agent System</h3><p>Multi-agent workflow for supplier email changes, inventory risk detection and reorder planning across three warehouses.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Supply-Chain-Agents" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">04</span></div><h3>Kiroween — Research &amp; Link Recovery</h3><p>Research application for recovering and organizing archived web material into searchable, source-linked cards.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Kiroween" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">05</span></div><h3>AIQUBIX Academy</h3><p>Role-based learning platform concept for students, trainers, managers and administrators, with attendance, batches and progress workflows.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Aiqubix" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">06</span></div><h3>English Accent Practice</h3><p>Conversational English practice app with spoken-answer playback, pronunciation feedback and learner-focused exercises.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/-English-Accent-" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">07</span></div><h3>Market Intelligence AI Agent</h3><p>Market research pipeline combining FastAPI, Streamlit, Apify collection and Qdrant retrieval.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Market-Intelligence-AI-Agent" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">08</span></div><h3>Vision Transformer Attention Visualizer</h3><p>Visualizes CLS-to-patch attention from a Vision Transformer and overlays attention maps on uploaded images.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Vision-transformers-from-scratch" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">09</span></div><h3>Mixture of Experts Routing Lab</h3><p>Interactive sparse top-k expert routing simulation with routing weights and expert utilization.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/MOE-Mixture_of_Experts" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="project-btn demo-btn" href="https://moe-mixtureofexperts.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">10</span></div><h3>Google ADK + Gemini + MCP</h3><p>Agent workflow demonstrating Google ADK, Gemini models and MCP tool integration.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/ADK-Google-ADK-Gemini-MCP-Integration" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">11</span></div><h3>AI Currency Conversion Agent</h3><p>Google ADK-based agent for currency conversion and structured financial instructions.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/AI-Currency-Conversion-Agent-using-Google-ADK" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="project-btn demo-btn" href="https://ai-currency-conversion-agent-using-app-ad.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">12</span></div><h3>Multi-Agent Story Generation</h3><p>Multi-agent story generation and refinement pipeline using Google ADK.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Multi-Agent-Story-Generation-Refinement-Pipeline-Google-ADK-" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">13</span></div><h3>Customer Churn Classification</h3><p>Machine-learning workflow for churn prediction, preprocessing, model evaluation and interactive prediction.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Customer-Churn-Classfication" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="project-btn demo-btn" href="https://customer-churn-classfication.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">14</span></div><h3>Netflix Recommendation Engine</h3><p>Movie recommendation system using content-based and collaborative filtering techniques.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Netflix-Recommendation-Engine" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="project-btn demo-btn" href="https://netflix-recommendation-engine-06.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">15</span></div><h3>Handwritten Digit Recognition</h3><p>Digit classification application using a trained neural network and image input.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/HWD" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="project-btn demo-btn" href="https://hand-written-digit.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">16</span></div><h3>Health Insurance Prediction</h3><p>Predictive application for estimating health insurance costs from user and policy features.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/HIP" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="project-btn demo-btn" href="https://health-insuranceprediction.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">17</span></div><h3>Human Action Recognition</h3><p>Video-based human action classification using deep learning and VGG16 feature extraction.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Human-Action-Recognition" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">18</span></div><h3>LLMs from Scratch</h3><p>Hands-on implementations and experiments covering language-model fundamentals and transformer concepts.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/LLMs-from-scratch-book" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article>
+<article class="project-card"><div class="project-card-top"><span class="project-kicker">PROJECT</span><span class="project-number">19</span></div><h3>Data Science AI Tutor</h3><p>Learning assistant designed to explain data science and machine-learning topics through guided interactions.</p><div class="project-actions"><a class="project-btn github-btn" href="https://github.com/Arjun1443/Data-Science-AI-Tutor" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><span class="project-btn demo-btn unavailable" aria-disabled="true" title="A public live demo link is not currently listed">Demo not available</span></div></article></div>
+</section>
 
-                 <div class="project-card">
-                    <h3>AI-Currency-Conversion-Agent-using-Google-ADK </h3>
-                    <p>
-                       Developed end-to-end implementation of a an intelligent currency-conversion assistant built using the Google Agent Development Kit (ADK). The notebook demonstrates how to build a structured LLM agent capable of performing precise currency conversions, handling financial instructions, and executing requests with reasoning steps.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
+<section class="timeline-container" id="timeline">
+<div class="vertical-timeline"><div class="timeline-line"></div><div class="timeline-cards">
+<div class="timeline-card left"><div class="timeline-year">2026</div><div class="timeline-content"><div class="timeline-title">Subject Matter Expert (SME)</div><p>Current role focused on technical subject expertise, structured problem-solving, quality and clear communication across AI and technology-focused work.</p></div></div>
+<div class="timeline-card right"><div class="timeline-year">2024–2026</div><div class="timeline-content"><div class="timeline-title">AI / ML Technical Trainer</div><p>Delivered Python, machine learning, deep learning and AI training, translating technical concepts into practical lessons and hands-on projects. Training experience includes AIML training at Jain University and technical training engagements.</p></div></div>
+<div class="timeline-card left"><div class="timeline-year">2024</div><div class="timeline-content"><div class="timeline-title">Data Science & Analytics Intern — Zidio Development</div><p>Developed a pricing-optimization project using web scraping, exploratory data analysis and machine learning to study product price, form and net-weight patterns.</p></div></div>
+<div class="timeline-card right"><div class="timeline-year">2023</div><div class="timeline-content"><div class="timeline-title">Data Analytics & Visualization Virtual Internship — Accenture</div><p>Practiced data extraction, cleaning, transformation and visualization using Python and Tableau, applying analytics to business scenarios.</p></div></div>
+<div class="timeline-card left"><div class="timeline-year">2023</div><div class="timeline-content"><div class="timeline-title">Data Visualization Internship — TATA</div><p>Completed data-visualization training focused on framing business questions, selecting suitable visuals and communicating analytical insights.</p></div></div>
+<div class="timeline-card right"><div class="timeline-year">2022</div><div class="timeline-content"><div class="timeline-title">Freelance Technical Trainer</div><p>Mentored learners in Python, Artificial Intelligence, Machine Learning and Deep Learning through instruction and practical project work.</p></div></div>
+</div></div></section>
 
-                <div class="project-card">
-                    <h3>Multi-Agent-Story-Generation-Refinement-Pipeline-Google-ADK</h3>
-                    <p>
-                       Developed end-to-end implementation of a multi-agent LLM workflow using the Google Agent Development Kit (ADK). It demonstrates how to build, chain, and refine AI agents to generate higher-quality stories through iterative critique and improvement.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-
-                
-
-                <div class="project-card">
-                    <h3>Vision-transformers-from-scratch </h3>
-                    <p>
-                       Vision Transformers process images as sequences of patches. By analyzing the self-attention weights—specifically how the Class Token ([CLS]) attends to spatial patches in the final layers—we can generate heatmaps indicating regions of high importance.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-
-
-
-                
-                <div class="project-card">
-                    <h3>Created LLM- mini using 2M Parameters</h3>
-                    <p>
-                        Built a mini transformer-based Large Language Model with 2 million parameters using Python.
-Used Byte Pair Encoding (BPE) for efficient tokenization of text data.
-Implemented core transformer components like self-attention and feed-forward layers.
-Trained the model on small datasets to perform basic NLP tasks like text generation.
-Technologies used: Python, NLP, BPE, Transformers.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                <div class="project-card">
-                    <h3>Language Translation System using Encoder-Decoder Architecture</h3>
-                    <p>
-                        Created Language Translation System using Encoder-Decoder architecture in Python.
-Used parallel corpora for training on bilingual text pairs.
-Applied NLP preprocessing techniques like tokenization and padding.
-Implemented sequence-to-sequence model using LSTM layers.
-Enabled translation from source to target language with reasonable accuracy.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                
-                <div class="project-card">
-                    <h3>Text-to-Video Generation using DAMO-Vilab LLM</h3>
-                    <p>
-                        Developed a system to convert natural language prompts into short videos.
-Utilized DAMO-Vilab’s pre-trained LLM for high-quality video generation.
-Processed input text through the model’s diffusion-based architecture.
-Explored prompt engineering techniques to improve visual coherence.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                <div class="project-card">
-                    <h3>Human Action Recognition</h3>
-                    <p>
-                        Human Action Recognition using Deep Learning and VGG16 architecture.
-Built a model to classify human actions from video frame sequences.
-Used VGG16 pretrained CNN for spatial feature extraction.
-Processed video data into frame-level inputs for training and evaluation.
-Achieved high accuracy on benchmark human activity datasets.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                <div class="project-card">
-                    <h3>Data Science Mentor Chatbot using Gemini</h3>
-                    <p>
-                    Data Science Mentor Chatbot using Gemini
-Built an AI-powered chatbot to guide users on Data Science topics.
-Integrated Google Gemini for answering queries interactively.
-Covered topics like Python, ML, statistics, and career guidance.
-Designed prompt structures for context-aware responses.
-                    </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                <div class="project-card">
-                    <h3>Recommendation Engine</h3>
-                    <p>Movie Recommendation Engine using content-based and collaborative filtering.
-Analyzed user ratings, genres, and movie metadata for personalized suggestions.
-Implemented cosine similarity and matrix factorization techniques.
-Built with scalable pipelines for real-time recommendations.
-Tested on datasets like MovieLens for accuracy and relevance.</p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                <div class="project-card">
-                    <h3>Customer Churn Prediction</h3>
-                    <p>
-                       Customer Churn Prediction using supervised machine learning techniques.
-Analyzed customer behavior and service usage patterns to identify churn risks.
-Performed data preprocessing, feature selection, and class balancing.
-Trained classification models like Logistic Regression, Decision Tree, and Random Forest.
-Achieved high accuracy and recall to detect potential churners. </p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-                <div class="project-card">
-                    <h3>HR Analytics</h3>
-                    <p>
-                        HR Analytics for data-driven insights into employee performance and retention.
-Analyzed workforce data to identify trends in attrition, promotions, and satisfaction.
-Performed EDA, correlation analysis, and built predictive models.
-Generated dashboards and reports to support HR decision-making.
-Used classification models to predict employee attrition risks.</p>
-                    <a href="#" target="_blank" class="learn-more-btn">Learn more</a>
-                </div>
-            </div>
-
-                <div class="project-card"><h3>Agentic RAG Research Assistant</h3><p>Research assistant for paper discovery, PDF question answering and project drafting. Explores page-aware chunking, hybrid BM25 and embedding retrieval, reciprocal-rank fusion, provenance and critic-driven corrective retrieval. Stack: Python, FAISS, Groq, FastAPI.</p><a href="https://github.com/Arjun1443/Agentic-RAG-Research-Assistant" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Sentinel — AI Security Assistant</h3><p>Security workflow for moving from findings to verified fixes, including exact-commit context, revision comparison, OSV checks and Markdown/SARIF reports.</p><a href="https://github.com/Arjun1443/Sentinel" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Supply Chain Agents</h3><p>Multi-agent distributor workflow that extracts supplier email changes, monitors stock risks and prepares reorder recommendations across Hyderabad, Bengaluru and Pune warehouses.</p><a href="https://github.com/Arjun1443/Supply-Chain-Agents" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Kiroween — Tombstone</h3><p>Dead-link recovery and research application that turns archived web material into searchable, source-linked research cards with dated excerpts.</p><a href="https://github.com/Arjun1443/Kiroween" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>AIQUBIX Academy</h3><p>Role-based education platform concept for students, trainers, senior managers and administrators, covering attendance, batches, learning progress and staff workflows.</p><a href="https://github.com/Arjun1443/Aiqubix" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>English Accent Practice</h3><p>Conversational English practice app focused on spoken responses, pronunciation playback and feedback for language learners.</p><a href="https://github.com/Arjun1443/-English-Accent-" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Market Intelligence AI Agent</h3><p>Research pipeline combining a FastAPI backend, Streamlit dashboard, Apify source collection and Qdrant retrieval.</p><a href="https://github.com/Arjun1443/Market-Intelligence-AI-Agent" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Vision Transformer Lens</h3><p>Streamlit companion app that extracts final-block CLS-to-patch attention from a pretrained Vision Transformer and overlays attention on uploaded images.</p><a href="https://github.com/Arjun1443/Vision-transformers-from-scratch" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>MoE Routing Lab</h3><p>Interactive simulation of sparse top-k expert routing, routing weights and expert utilization using synthetic inputs.</p><a href="https://github.com/Arjun1443/MOE-Mixture_of_Experts" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Emergency Vehicle Detection</h3><p>YOLOv8-based emergency vehicle detection workflow with model training, evaluation and Streamlit image/webcam inference.</p><a href="https://github.com/Arjun1443?tab=repositories" target="_blank" class="learn-more-btn">Browse repositories</a></div>
-                <div class="project-card"><h3>Customer Churn Classification</h3><p>Interactive Random Forest classification workflow with preprocessing, held-out evaluation and customer-level prediction exploration.</p><a href="https://github.com/Arjun1443/Customer-Churn-Classfication" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-                <div class="project-card"><h3>Data Science AI Tutor</h3><p>Educational AI project designed to explain data science and machine-learning topics through guided explanations and practical learning examples.</p><a href="https://github.com/Arjun1443/Data-Science-AI-Tutor" target="_blank" class="learn-more-btn">View on GitHub</a></div>
-        </section>
-
-        <section class="timeline-container" id="timeline">
-          
-            <div class="vertical-timeline">
-                <div class="timeline-line"></div>
-                <div class="timeline-cards">
-                    <div class="timeline-card left">
-                        <div class="timeline-year">2022</div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Freelance Technical Trainer</div>
-                            <p>
-                                To educate and mentor students, professionals, or corporate teams on Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning concepts and tools, either through live sessions, recorded content, or hands-on projects.
-                               </p>
-                        </div>
-                    </div>
-                    <div class="timeline-card right">
-                        <div class="timeline-year">2023</div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Data Analytics and Visualization Internship(Virtual), Accenture</div>
-                            <p>
-                               Hands-On Learning: Immersive sessions covered data extraction, cleaning, and transformation, led by industry professionals.
-
-
-Tool Proficiency: Gained proficiency in Python and Tableau for data analysis and visualization, enhancing decision-making insights.
-
-Visualization Skills: Developed expertise in creating impactful charts and dashboards to convey data effectively.
-
-Real-World Applications: Applied data analytics to solve practical business challenges, gaining hands-on experience in data-driven decision-making.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-card left">
-                        <div class="timeline-year">2023</div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Data Visualization (Internship), TATA</div>
-                            <p>
-                                Successfully completed a data visualization course in August 2023. Developed skills in framing business scenarios, choosing appropriate visuals, creating effective visualizations, and communicating insights and analysis.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-card right">
-                        <div class="timeline-year">2024</div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Technical Trainer, Innogeecks Technologies</div>
-                            <p>
-                                Enthusiastic Python and ML trainer with a strong foundation in Python Programming and machine learning concepts. Adept at
-
-translating complex technical topics into clear and engaging learning experiences. Seeking to
-
-leverage existing knowledge and communication skills to transition into a AI Developer role,
-
-where I can actively contribute to building and deploying data-driven solutions.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-card left">
-                        <div class="timeline-year">2024</div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Data Science & Analytics, Zidio Development (Paid Internship)</div>
-                            <p>
-                                •Developed a pricing optimization model for whey protein products using web scraping, EDA, and machine learning, providing insights on optimal price, product form, and net weight.
-                        </div>
-                    </div>
-                    <div class="timeline-card right">
-                        <div class="timeline-year">2024</div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Pursuing M.Tech</div>
-                            <p>
-                                Currently pursuing M.Tech in Artificial Intelligence and Data Science at SRM University, Chennai, with a focus on advanced AI techniques and data-driven solutions.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-card left"><div class="timeline-year">2026</div><div class="timeline-content"><div class="timeline-title">Subject Matter Expert (SME)</div><p>Working with technical subject expertise, structured problem-solving and clear communication in AI and technology-focused work. Azure AI Engineer Associate certification cleared in July 2026.</p></div></div>
-        </section>
-
-        <section class="contact-section" id="contact">
+<section class="contact-section" id="contact">
             <h2>Contact</h2>
             <div>
                 <p style="margin-bottom: 20px;"><strong>NAGA ANWESH REDDY JANGA</strong></p>
